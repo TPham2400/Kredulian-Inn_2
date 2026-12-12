@@ -1,0 +1,61 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    background-image: url(background/Kredulian-Gradiant.jpg);
+    background-repeat: repeat;
+}
+a:link {
+    color: #FFFAFA;
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+    color: #C0C0C0;
+}
+a:hover {
+    text-decoration: none;
+    color: #708090;
+}
+a:active {
+    text-decoration: none;
+    color: #FFFAFA;
+}
+h1{
+    font-size: 28pt;
+    color: #0F151D;
+    border-style: solid;
+    border-color: #0F1515;
+    background-color: #0F151D;
+    display: table;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    max-width: 0em;
+    max-height: 0em;
+    min-height: 0em;
+    height: 0em;
+    width: 0em;
+    min-width: 0em;
+
+}
+h2 {
+    font-size: 22pt;
+    color: #FFD700;
+}
+h3 {
+    font-size: 20pt;
+    color: #8C00BF;
+}
+h4 {
+    font-size: 18pt;
+    color: #FF8C00;
+}
+h5 {
+    font-size: 16pt;
+    color: #0F151D;
+}
+h6 {
+    font-size: 14pt;
+    color: #FFFAFA;
+}
